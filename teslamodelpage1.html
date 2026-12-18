@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Style Tesla Sections with Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                100: "#dbeafe",
+                200: "#bfdbfe",
+              },
+              secondary: {
+                100: "#f3e8ff",
+                200: "#e9d5ff",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div class="max-w-5xl mx-auto px-4">
+    <header class="flex items-center justify-between py-6">
+      <strong class="mx-10">TESLA</strong>
+      <a href="#specs" class="text-sm text-slate-700 hover:text-black mr-10">
+        Specs</a>
+    </header>
+
+    <main>
+      <section id="features">
+        <div class="bg-primary-100 p-3 m-10 shadow-md rounded-lg">
+        <a href="#specs">
+          <span class="inline-block bg-primary-200 text-slate-700 text-sm font-medium px-2.5 py-1 rounded mb-2 hover:text-black mt-1 m-2 shadow-md">Model 3</span>
+          <h1 class="text-2xl font-bold m-2">Ready for the road</h1>
+          <p class="m-2 text-sm">An electric sedan for everyday drives.</p>
+        </a>
+        </div>
+      </section>
+
+      <section id="specs">
+        <h2 class="text-2xl m-10 font-bold mb-0">Quick specs</h2>
+        <div class="flex flex-row grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <article class="bg-white border boder-secondary-200 p-6 m-10 shadow-md rounded-lg basis-64">
+            <h3 class="text-sm text-slate-500">Range</h3>
+            <p class="font-bold text-xl">321 mi</p>
+          </article>
+          <article class="bg-white border border-secondary-200 p-6 m-10 shadow-md rounded-lg basis-64">
+            <h3 class="text-sm text-slate-500">Seating</h3>
+            <p class="font-bold text-xl">5 adults</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    </div>
+  </body>
+</html>
